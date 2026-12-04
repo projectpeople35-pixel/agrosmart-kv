@@ -1,0 +1,6 @@
+{
+  "name": "AGROSMART V2.5 — Smart Plant Requirement Detection System",
+  "description": "Smart agriculture and plant requirement detection system built for PM SHRI Kendriya Vidyalaya Ambernath - Shift 1, featuring real-time ESP32/Arduino telemetry, botanical auto-fill, irrigation control, and plant care diagnostics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
